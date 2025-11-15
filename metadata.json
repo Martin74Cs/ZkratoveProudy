@@ -1,0 +1,5 @@
+{
+  "name": "Výpočet zkratových poměrů sítě",
+  "description": "Aplikace pro interaktivní výpočet zkratových proudů v elektrické síti. Umožňuje uživatelům přidávat, odebírat a konfigurovat jednotlivé prvky sítě (zdroj, transformátor, vedení) a následně vypočítat výsledné zkratové poměry.",
+  "requestFramePermissions": []
+}
